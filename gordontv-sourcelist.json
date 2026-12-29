@@ -268,6 +268,51 @@
       "isAdult": false
     },
     {
+      "name": "爱奇艺资源",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "优质资源",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "isAdult": false
+    },
+    {
+      "name": "360资源(备用)",
+      "url": "https://360zyzz.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "爱坤资源",
+      "url": "https://ikunzy.vip/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "优质资源(备用)",
+      "url": "https://api.yzzy-api.com/inc/api_mac10.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "量子资源(备用)",
+      "url": "https://lzizy8.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "电影天堂(备用)",
+      "url": "http://dyttzy5.tv/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "JJ资源",
+      "url": "http://caiji.jjzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "番茄资源",
+      "url": "https://fqzy.me/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "乐播资源",
       "url": "https://lbapi9.com/api.php/provide/vod",
       "isAdult": true
@@ -375,6 +420,11 @@
     {
       "name": "搜AV资源",
       "url": "https://api.souavzyw.net/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "滴滴资源",
+      "url": "https://api.ddapi.cc/api.php/provide/vod",
       "isAdult": true
     }
   ],
